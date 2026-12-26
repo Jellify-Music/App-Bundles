@@ -1,3 +1,6 @@
 {
-  "version": "PULL_REQUEST - Margelo folks are Awesome (INM)"
+  "version": "PULL_REQUEST - Git Blame violet (Q61)",
+  "patches": {
+    "PULL_REQUEST - Margelo folks are Awesome (INM)": "patches/PULL_REQUEST_-_Margelo_folks_are_Awesome_INM_-PULL_REQUEST_-_Git_Blame_violet_Q61_.zip"
+  }
 }
